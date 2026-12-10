@@ -46,19 +46,6 @@ pnpm dev
 
 Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-### Production Build
-
-To build the static application for production:
-
-```bash
-pnpm build
-```
-
-To preview the production build locally:
-
-```bash
-pnpm preview
-```
 
 ## 👤 Author
 
