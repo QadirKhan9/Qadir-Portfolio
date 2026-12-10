@@ -60,14 +60,6 @@ To preview the production build locally:
 pnpm preview
 ```
 
-## 🌐 Deployment
-
-The output in `dist/` is 100% static and can be deployed directly to:
-- [Vercel](https://vercel.com)
-- [Netlify](https://netlify.com)
-- [GitHub Pages](https://pages.github.com)
-- [Cloudflare Pages](https://pages.cloudflare.com)
-
 ## 👤 Author
 
 **Abdul Qadir Khan**
